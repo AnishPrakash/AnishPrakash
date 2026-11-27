@@ -1,57 +1,54 @@
 <h1 align="center">Anish Prakash</h1>
 
 <p align="center">
-  B.Tech CSE (AI & ML) · VIT Chennai · CGPA 9.2/10<br/>
-  Systems programmer · Applied ML · Low-latency infrastructure<br/>
-  Cloud & DevOps Team · GDG on Campus VIT Chennai (2026–27)
+  B.Tech CSE (AI &amp; ML) · VIT Chennai · CGPA 9.20/10<br/>
+  Low-latency systems · Quantitative development · Applied AI<br/>
+  Cloud &amp; DevOps Team · GDG on Campus VIT Chennai (2026–27)
 </p>
 
 <p align="center">
-  <a href="mailto:anish1.prakash@gmail.com">anish1.prakash@gmail.com</a> ·
-  <a href="https://www.linkedin.com/in/anish-prakash-6b3725385/">LinkedIn</a>
+  <a href="mailto:anish1.prakash@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/anish-prakash-6b3725385/">LinkedIn</a> ·
+  <a href="https://www.skills.google/public_profiles/b1f8fbdb-4aba-4956-8c43-c63b3d20d05c">Google Cloud Skills</a> ·
+  <a href="https://drive.google.com/drive/folders/13XjBYf-_9nAo_K3IAtbnNzpW9NB5xFTi">Certificates</a>
 </p>
 
 ---
 
-### What I build
+### About
 
-I write production-grade systems — not tutorials, not homework. Everything pinned below is a working implementation with benchmarks, tests, or real results.
+Second-year CS (AI &amp; ML) student. S grades in Data Structures &amp; Algorithms and Object-Oriented Programming in C/C++. I work in C, C++, Python and Java, and I'm drawn to problems where correctness and latency can be measured, not argued about.
 
-- **[VecDB](https://github.com/AnishPrakash/vecdb)** — Custom vector database in Rust. HNSW index, WAL, SQ8 quantization. >95% Recall@10, <1ms P99 on SIFT1M.
-- **[LOB Engine](https://github.com/AnishPrakash/lob-engine)** — HFT matching engine in C++20. 27M orders/sec · 42ns P50 · AVX2 SIMD · zero heap allocation on hot path.
-- **[Arena](https://github.com/AnishPrakash/arena)** — Deterministic remote code execution judge in Go, built for the GDG on Campus VIT Chennai Cloud & DevOps selection round. Control plane split from execution plane over Redis Streams; ephemeral Docker sandboxes (no network, read-only rootfs, cgroups v2, seccomp, dropped caps). 27.4ms P95 submission latency under a 7,371-job backlog · 9.03% timing CV on pinned cores · zero 5xx and 13,950 correct 429s under burst · ~$0.45 spot compute for a 500-participant 3-hour contest. 18-fixture golden verdict suite in CI.
-- **[Specter](https://github.com/AnishPrakash/specter)** ★ — AI supply chain attack intelligence platform. Won MicroCraft VibeAthon 6.0. 5 parallel scanners, 3D threat map, real-time alerts.
-- **[stranger](https://github.com/AnishPrakash/stranger)** — Offline supply-chain auditor for lockfiles, in Rust with **zero dependencies** — stdlib only, empty manifest. One 4,357-line file: hand-written RFC 8259 JSON parser, Cargo.lock TOML reader, PEP 508 reader, bounded Damerau-Levenshtein with confusable-glyph folding, npm node-resolution graph engine, ANSI renderer. 9 offline risk rules (install scripts, typosquatting, off-registry sources, integrity mismatch) · `audit` / `diff` / `why` · reproducible builds on Linux + Windows · 58 stdlib-harness tests. Zero Dependency Hackathon 2026, Track A.
-- **[OSmosis](https://github.com/AnishPrakash/osmosis)** — Linux kernel behavioral fingerprinting via eBPF. Isolation Forest anomaly detection, zero kernel modification.
-- **[Redrob Ranker](https://huggingface.co/spaces/anishprakash/redrob_ranker)** — Ranked 100K candidate profiles in <2min CPU. XGBoost LambdaMART + FAISS + BM25 + adversarial defenses.
-- **[qoi-rust](https://github.com/AnishPrakash/qoi-rust)** — Zero-unsafe Rust port of the QOI image format. 27.9M-iteration fuzz run, zero panics.
-- **[ARGUS](https://github.com/AnishPrakash/argus)** — Real-time road surveillance system. 4-stage CV pipeline: YOLOv8l base detection (mAP50 80%+) → YOLOv8m emergency vehicle classifier (mAP50 0.85) → EfficientNetB0 helmet violation detector → EfficientNetB0 make/model classifier (196 classes). Selective model execution per-frame via frontend toggles. Live WebSocket dashboard via Supabase Realtime. FastAPI backend · Next.js · Deployed on Railway + Vercel.
-- **[CodeSentinel](https://github.com/AnishPrakash/codesentinel)** — Local-first SAST scanner and VS Code extension with an educational remediation gate. Deterministic structural AST matching via tree-sitter (Python, JS, Java) mapped directly to CWE, OWASP, and NIST controls. Zero-hallucination architecture: strictly separates hard AST facts from an opt-in ML triage model (0.772 macro F1 on OWASP Benchmark). Refuses to auto-fix vulnerabilities until the developer answers a comprehension question; tracks learning progress in a local, source-code-free SQLite ledger. <5ms median scan latency per file · staged-only git pre-commit hook · zero network calls.
+I design the architecture, specs and tests for my projects and build them with AI coding tools. Every number below comes from a benchmark, test suite or log that lives in the repo.
 
----
+### Projects
 
-### Community
+| Project | What it is | Evidence |
+|---|---|---|
+| **[lob-engine](https://github.com/AnishPrakash/lob-engine)** · C++20 | Limit order book and matching engine. Price-time priority, NASDAQ ITCH 5.0 parser, FIX 4.2 execution reports, preallocated order pool with intrusive lists, bitset price-level index, gRPC metrics sidecar | Google Benchmark suite · GitHub Actions CI |
+| **[arena](https://github.com/AnishPrakash/arena)** · Go | Sandboxed remote code-execution judge, built for the GDG Cloud &amp; DevOps selection round. Control and execution planes split over Redis Streams; containers with no network, read-only rootfs, dropped capabilities, cgroups v2 and seccomp | 27.4 ms p95 submission latency under a 7,371-job backlog, zero 5xx · 9.03% CPU-time CV on pinned cores · 18-program golden verdict suite |
+| **[vecdb](https://github.com/AnishPrakash/vecdb)** · Rust | Vector database. HNSW index, AVX2/FMA distance kernels, SQ8 and product quantization, CRC32 write-ahead log, mmap storage, Axum REST API, Python SDK with a RAG demo | GitHub Actions CI |
+| **[specter](https://github.com/AnishPrakash/specter)** ★ · TypeScript | Supply-chain threat intelligence. Five parallel scanners (OSV.dev CVEs, commit secrets, Dockerfiles, API surface, env leaks), 0–100 threat score, LLM remediation briefs, n8n alerts, 3D attack graph | **Winner, VibeAthon 6.0** · [live demo](https://specter-seven.vercel.app/) |
+| **[stranger](https://github.com/AnishPrakash/stranger)** · Rust | Offline lockfile auditor with zero dependencies (empty Cargo manifest). Its own JSON, Cargo.lock and PEP 508 parsers, npm resolution graph, Damerau-Levenshtein typosquat detection, 9 risk rules | 58 tests · byte-identical reproducible builds on Linux and Windows · Zero Dependency Hackathon 2026 |
+| **[qoi-rust](https://github.com/AnishPrakash/qoi-rust)** · Rust | Port of the QOI image codec with zero `unsafe` | Byte-for-byte identical to the C reference · 22 tests · ~28M differential-fuzz iterations, zero panics |
 
-- **GDG on Campus VIT Chennai** — Member, Cloud & DevOps Team · 2026–27
+### Patent
 
----
+**Adaptive Smart Cane**, an edge-AI navigation aid for visually impaired users. I'm a co-inventor, with the patent filing in progress through VIT IP &amp; Sponsored Research (Yukti ID IR2026-1025003). It runs YOLOv8n and EfficientNet-Lite1 on the device, tracks with ByteTrack, and routes over a GPS stress map.
+
+### Research
+
+- **MoViT: Optimizing Brain MRI Classification of Brain Tumours**, with Prof. Rajesh R. In submission with Springer Nature. I reimplemented the MobileNetV3 + ViT model in PyTorch and ran ablations, Grad-CAM, t-SNE and Monte Carlo dropout uncertainty.
+- **Multi-agent small language models for code generation**, in development. I'm writing the methodology: architect, implementer, debugger and breaker agents on Qwen2.5-Coder 3B, built with LangGraph.
+- **Speech LLM**, in ideation with Dr. Brindha S's research team.
 
 ### Stack
 
 ```text
-Languages    C · C++20 · Rust · Go · Python
-AI / ML      RAG · FAISS/HNSW · XGBoost LambdaMART · Isolation Forest · LLM Orchestration
-Systems      eBPF · AVX2 SIMD · NUMA threading · cgroups v2 · seccomp · gRPC · CMake · Embedded / RPi / Arduino
-Infra        Docker · Redis Streams · PostgreSQL · GCP · Railway · Vercel
-Web          Next.js · React · Supabase · Axum · n8n
+Languages     C · C++20 · Python · Java · SQL      (projects in Rust, Go, TypeScript)
+Systems       Order books · ITCH/FIX · SIMD · multithreading · Linux · gRPC · CMake
+AI / ML       Computer vision · edge AI · vector search (HNSW) · RAG · LLMs · prompt engineering
+Infra         Docker · Kubernetes · Redis Streams · PostgreSQL · Prometheus · Grafana · GCP · CI/CD
 ```
 
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++20-00599C?style=flat&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
-</p>
+DSA practice syncs to [LeetCode](https://github.com/AnishPrakash/LeetCode) and [Codeforces](https://github.com/AnishPrakash/Codeforces).
