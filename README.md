@@ -50,5 +50,3 @@ Systems       Order books · ITCH/FIX · SIMD · multithreading · Linux · gRPC
 AI / ML       Computer vision · edge AI · vector search (HNSW) · RAG · LLMs · prompt engineering
 Infra         Docker · Kubernetes · Redis Streams · PostgreSQL · Prometheus · Grafana · GCP · CI/CD
 ```
-
-DSA practice syncs to [LeetCode](https://github.com/AnishPrakash/LeetCode) and [Codeforces](https://github.com/AnishPrakash/Codeforces).
