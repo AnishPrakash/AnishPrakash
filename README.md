@@ -18,7 +18,7 @@
 
 ### About
 
-Second-year CS (AI &amp; ML) student. S grades in Data Structures &amp; Algorithms and Object-Oriented Programming in C/C++. I work in C, C++, Python and Java, and I'm drawn to problems where correctness and latency can be measured, not argued about.
+Second-year CS (AI &amp; ML) student. S grades in Java, Data Structures &amp; Algorithms, and Object-Oriented Programming in C/C++. I work in C, C++, Python and Java, and I'm drawn to problems where correctness and latency can be measured, not argued about.
 
 I design the architecture, specs and tests for my projects and build them with AI coding tools. Every number below comes from a benchmark, test suite or log that lives in the repo.
 
